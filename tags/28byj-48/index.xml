@@ -1,0 +1,28 @@
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>28BYJ-48 on inajobのいろいろレビュー</title>
+    <link>https://inajob.github.io/iroiro-review/tags/28byj-48/</link>
+    <description>Recent content in 28BYJ-48 on inajobのいろいろレビュー</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>ja-JP</language>
+    <lastBuildDate>Sun, 29 Nov 2026 21:22:31 +0000</lastBuildDate>
+    
+	<atom:link href="https://inajob.github.io/iroiro-review/tags/28byj-48/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>15ドルで作れる壁掛けペンプロッタ</title>
+      <link>https://inajob.github.io/iroiro-review/post/15%E3%83%89%E3%83%AB%E3%81%A7%E4%BD%9C%E3%82%8C%E3%82%8B%E5%A3%81%E6%8E%9B%E3%81%91%E3%83%9A%E3%83%B3%E3%83%97%E3%83%AD%E3%83%83%E3%82%BF/</link>
+      <pubDate>Sun, 29 Nov 2026 21:22:31 +0000</pubDate>
+      
+      <guid>https://inajob.github.io/iroiro-review/post/15%E3%83%89%E3%83%AB%E3%81%A7%E4%BD%9C%E3%82%8C%E3%82%8B%E5%A3%81%E6%8E%9B%E3%81%91%E3%83%9A%E3%83%B3%E3%83%97%E3%83%AD%E3%83%83%E3%82%BF/</guid>
+      <description>&lt;img src="https://inajob.github.io/iroiro-review/img/15ドルで作れる壁掛けペンプロッタ.jpg"&gt;Stringent, the $15 Wall Plotterから発見。画像もここから転載。
+ペンプロッタの方式の一つに、壁掛け式のものがあります。
+この記事では、Arduino UNOや28BYJ-48ステッピングモーターなど安価な部品を使い、糸を交差させて壁やホワイトボードに描く最小構成プロッタの変遷が紹介されています。3Dプリント筐体から牛乳パックのキャップや結束バンドで作る版まで広げつつ、SDカードや赤外線リモコン対応へ進化させた流れが書かれており、具体的な配線やコード、シミュレータの詳細は元記事に載っています。
+安い部品でどこまでの性能が出るのか気になります。
+【参考価格】ステッピングモーター28BYJ-48とドライバボード(Amazon)
+ </description>
+    </item>
+    
+  </channel>
+</rss>
+

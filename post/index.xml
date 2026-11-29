@@ -5,9 +5,23 @@
     <description>Recent content in Posts on inajobのいろいろレビュー</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>ja-JP</language>
-    <lastBuildDate>Thu, 26 Nov 2026 22:33:06 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 21:22:31 +0000</lastBuildDate>
     
 	<atom:link href="https://inajob.github.io/iroiro-review/post/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>15ドルで作れる壁掛けペンプロッタ</title>
+      <link>https://inajob.github.io/iroiro-review/post/15%E3%83%89%E3%83%AB%E3%81%A7%E4%BD%9C%E3%82%8C%E3%82%8B%E5%A3%81%E6%8E%9B%E3%81%91%E3%83%9A%E3%83%B3%E3%83%97%E3%83%AD%E3%83%83%E3%82%BF/</link>
+      <pubDate>Sun, 29 Nov 2026 21:22:31 +0000</pubDate>
+      
+      <guid>https://inajob.github.io/iroiro-review/post/15%E3%83%89%E3%83%AB%E3%81%A7%E4%BD%9C%E3%82%8C%E3%82%8B%E5%A3%81%E6%8E%9B%E3%81%91%E3%83%9A%E3%83%B3%E3%83%97%E3%83%AD%E3%83%83%E3%82%BF/</guid>
+      <description>&lt;img src="https://inajob.github.io/iroiro-review/img/15ドルで作れる壁掛けペンプロッタ.jpg"&gt;Stringent, the $15 Wall Plotterから発見。画像もここから転載。
+ペンプロッタの方式の一つに、壁掛け式のものがあります。
+この記事では、Arduino UNOや28BYJ-48ステッピングモーターなど安価な部品を使い、糸を交差させて壁やホワイトボードに描く最小構成プロッタの変遷が紹介されています。3Dプリント筐体から牛乳パックのキャップや結束バンドで作る版まで広げつつ、SDカードや赤外線リモコン対応へ進化させた流れが書かれており、具体的な配線やコード、シミュレータの詳細は元記事に載っています。
+安い部品でどこまでの性能が出るのか気になります。
+【参考価格】ステッピングモーター28BYJ-48とドライバボード(Amazon)
+ </description>
+    </item>
     
     <item>
       <title>アヒル型のワンキーマクロデバイス</title>
@@ -121,19 +135,6 @@ NTCサーミスタというのは、温度が上がると電気抵抗が下が�
 この記事では、NTCサーミスタとMOSFET、そしてLEDを組み合わせることで、実際に火を近づけて点火し、息を吹きかけて消火できる電子キャンドルについて紹介されています。
 温度変化に応じた抵抗値の変化というシンプルなアナログ特性を、回路の直感的なインタラクションに応用しているアプローチが面白いと感じました。
  </description>
-    </item>
-    
-    <item>
-      <title>マイクロコントローラ向けのGUIを備えたOS「SylphideOS」</title>
-      <link>https://inajob.github.io/iroiro-review/post/%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AD%E3%83%BC%E3%83%A9%E5%90%91%E3%81%91%E3%81%AEgui%E3%82%92%E5%82%99%E3%81%88%E3%81%9Fossylphideos/</link>
-      <pubDate>Thu, 12 Nov 2026 21:28:54 +0000</pubDate>
-      
-      <guid>https://inajob.github.io/iroiro-review/post/%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AD%E3%83%BC%E3%83%A9%E5%90%91%E3%81%91%E3%81%AEgui%E3%82%92%E5%82%99%E3%81%88%E3%81%9Fossylphideos/</guid>
-      <description>&lt;img src="https://inajob.github.io/iroiro-review/img/マイクロコントローラ向けのGUIを備えたOS「SylphideOS」.jpg"&gt;An Attempt At A Useful Desktop OS For Microcontrollersから発見。画像もここから転載。
-Sylphide OSというのは、MMUを持たないリソースの限られたマイクロコントローラ上で、80〜90年代のホームコンピュータのようなデスクトップ環境を実現するための汎用オペレーティングシステムです。
-この記事では、Linuxを動かせない安価な現代の高性能マイコン（ESP32-P4やRaspberry Pi Pico 2など）をターゲットに、FreeRTOSをベースとして独自のドライバやウィンドウマネージャを構築する「Sylphide OS」の設計思想や現状について紹介しています。
-見た目はClassic Macintoshっぽいですが独自の実装となっています
-マイコンの限界に挑戦しながらレトロなGUI環境をスクラッチで実装していくというアプローチは興味深く、私としてはこれが日本語対応してくれればなぁと感じています。</description>
     </item>
     
   </channel>
