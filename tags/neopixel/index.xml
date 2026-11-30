@@ -5,9 +5,22 @@
     <description>Recent content in NeoPixel on inajobのいろいろレビュー</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>ja-JP</language>
-    <lastBuildDate>Tue, 13 Oct 2026 21:55:20 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 21:36:09 +0000</lastBuildDate>
     
 	<atom:link href="https://inajob.github.io/iroiro-review/tags/neopixel/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>ストリップLEDをひねって折り返す方式で組み立てたマトリクスLED表示機</title>
+      <link>https://inajob.github.io/iroiro-review/post/%E3%82%B9%E3%83%88%E3%83%AA%E3%83%83%E3%83%97led%E3%82%92%E3%81%B2%E3%81%AD%E3%81%A3%E3%81%A6%E6%8A%98%E3%82%8A%E8%BF%94%E3%81%99%E6%96%B9%E5%BC%8F%E3%81%A7%E7%B5%84%E3%81%BF%E7%AB%8B%E3%81%A6%E3%81%9F%E3%83%9E%E3%83%88%E3%83%AA%E3%82%AF%E3%82%B9led%E8%A1%A8%E7%A4%BA%E6%A9%9F/</link>
+      <pubDate>Mon, 30 Nov 2026 21:36:09 +0000</pubDate>
+      
+      <guid>https://inajob.github.io/iroiro-review/post/%E3%82%B9%E3%83%88%E3%83%AA%E3%83%83%E3%83%97led%E3%82%92%E3%81%B2%E3%81%AD%E3%81%A3%E3%81%A6%E6%8A%98%E3%82%8A%E8%BF%94%E3%81%99%E6%96%B9%E5%BC%8F%E3%81%A7%E7%B5%84%E3%81%BF%E7%AB%8B%E3%81%A6%E3%81%9F%E3%83%9E%E3%83%88%E3%83%AA%E3%82%AF%E3%82%B9led%E8%A1%A8%E7%A4%BA%E6%A9%9F/</guid>
+      <description>&lt;img src="https://inajob.github.io/iroiro-review/img/ストリップLEDをひねって折り返す方式で組み立てたマトリクスLED表示機.jpg"&gt;A 3D Printed Pixel Clock, With A Twistから発見。画像もここから転載。
+アドレサブルRGB LEDテープを細かく切って配線し直すのは、LEDを1個ずつはんだ付けするよりは楽でも、手間のかかる作業です。
+この記事では、2.5mのWS2812B LEDテープを切らずにそのまま3Dプリント筐体へ折り畳みながら通すことで、7×19のピクセルクロックを作る工夫が紹介されています。折り返し部分の内側に回って使われないLEDがいくつか出ますが、切り貼りの手間を省けるようにしており、ESP32とWebSerialやブラウザ上の設定画面を組み合わせた手軽な作りや、数層だけの3Dプリント面をディフューザーとして使う点にも触れられています。詳しい仕組みや作例は本文を確認してみてください。
+LEDテープを切らずにそのまま折り返して配置してしまう割り切り方が面白いと感じました。
+【参考価格】BTF-LIGHTING WS2812B ECO LEDテープライト RGBIC 1m 60LEDs/m 個別にアドレス指定可能 DC5V IP30</description>
+    </item>
     
     <item>
       <title>8×16のフルカラーLEDを搭載したBadge</title>
