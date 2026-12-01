@@ -1,13 +1,25 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>F1c100s on inajobのいろいろレビュー</title>
+    <title>F1C100s on inajobのいろいろレビュー</title>
     <link>https://inajob.github.io/iroiro-review/tags/f1c100s/</link>
-    <description>Recent content in F1c100s on inajobのいろいろレビュー</description>
+    <description>Recent content in F1C100s on inajobのいろいろレビュー</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>ja-JP</language>
-    <lastBuildDate>Wed, 26 Mar 2025 21:21:14 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 21:35:16 +0000</lastBuildDate>
     
 	<atom:link href="https://inajob.github.io/iroiro-review/tags/f1c100s/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>F1C100SをコアとしたSBC</title>
+      <link>https://inajob.github.io/iroiro-review/post/f1c100s%E3%82%92%E3%82%B3%E3%82%A2%E3%81%A8%E3%81%97%E3%81%9Fsbc/</link>
+      <pubDate>Tue, 01 Dec 2026 21:35:16 +0000</pubDate>
+      
+      <guid>https://inajob.github.io/iroiro-review/post/f1c100s%E3%82%92%E3%82%B3%E3%82%A2%E3%81%A8%E3%81%97%E3%81%9Fsbc/</guid>
+      <description>&lt;img src="https://inajob.github.io/iroiro-review/img/F1C100SをコアとしたSBC.jpg"&gt;Allwinner F1C100S DIY Linux Development Board by Denjhang&amp;rsquo;s Retro Hardware on Tindieから発見。画像もここから転載。
+Allwinner F1C100sというのは、DRAMをパッケージ内に内蔵しているため外付けメモリなしでLinuxを動かせるARM9コアのSoCで、高速メモリ配線の難しさを避けられるため自作Linux基板の題材によく使われます。
+この記事では、そのAllwinner F1C100sを搭載したDIY向けのLinux開発ボードが紹介されています。メインラインのLinuxやゲームボーイアドバンスのエミュレータが移植されており、UV硬化レジン製のケースや回路図、ソースコード一式が付属する仕様です。テスト用のシステムイメージやビルドノートも用意されているため、詳細が気になる方は販売ページを確認してみてください。
+回路図や移植済みのソースコードまで揃っているので、組み込みLinuxの仕組みをゼロから追いかけて学びたい人にとって手頃な教材になりそうで面白いと感じました。</description>
+    </item>
     
     <item>
       <title>F1C100s搭載のLinuxボードを自作する</title>
