@@ -1,0 +1,27 @@
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>コンポジット信号 on inajobのいろいろレビュー</title>
+    <link>https://inajob.github.io/iroiro-review/tags/%E3%82%B3%E3%83%B3%E3%83%9D%E3%82%B8%E3%83%83%E3%83%88%E4%BF%A1%E5%8F%B7/</link>
+    <description>Recent content in コンポジット信号 on inajobのいろいろレビュー</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>ja-JP</language>
+    <lastBuildDate>Thu, 03 Dec 2026 22:12:34 +0000</lastBuildDate>
+    
+	<atom:link href="https://inajob.github.io/iroiro-review/tags/%E3%82%B3%E3%83%B3%E3%83%9D%E3%82%B8%E3%83%83%E3%83%88%E4%BF%A1%E5%8F%B7/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>CH570でコンポジット信号を作る</title>
+      <link>https://inajob.github.io/iroiro-review/post/ch570%E3%81%A7%E3%82%B3%E3%83%B3%E3%83%9D%E3%82%B8%E3%83%83%E3%83%88%E4%BF%A1%E5%8F%B7%E3%82%92%E4%BD%9C%E3%82%8B/</link>
+      <pubDate>Thu, 03 Dec 2026 22:12:34 +0000</pubDate>
+      
+      <guid>https://inajob.github.io/iroiro-review/post/ch570%E3%81%A7%E3%82%B3%E3%83%B3%E3%83%9D%E3%82%B8%E3%83%83%E3%83%88%E4%BF%A1%E5%8F%B7%E3%82%92%E4%BD%9C%E3%82%8B/</guid>
+      <description>&lt;img src="https://inajob.github.io/iroiro-review/img/CH570でコンポジット信号を作る.jpg"&gt;Building A Single-Chip USB GPUから発見。画像もここから転載。
+マイコンで映像信号を生成するときは、同期タイミングの厳密さやフラッシュメモリからの命令読み出しによる待ち時間などが性能の壁になりやすいものです。
+この記事では、bitluniがCH570マイコン1個とわずかな受動部品、そして基板そのものをUSB-C端子やRCA端子に見立てた切り欠きでアナログ映像出力を実現したUSBシリアル端末兼GPUを作っています。SRAM上で高速処理を行いPWMでグレースケールの文字や図形を出す工夫や、ジャンパ線から電波としてテレビ側で拾えた話なども紹介されているので、細かい実装は本文を見てみてください。
+最小限の部品と基板形状の工夫で映像出力まで押し切る割り切りが面白いと感じました。
+ </description>
+    </item>
+    
+  </channel>
+</rss>
+
