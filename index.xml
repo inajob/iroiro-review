@@ -5,9 +5,22 @@
     <description>Recent content in Posts on inajobのいろいろレビュー</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>ja-JP</language>
-    <lastBuildDate>Tue, 01 Dec 2026 21:35:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 20:57:46 +0000</lastBuildDate>
     
 	<atom:link href="https://inajob.github.io/iroiro-review/post/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Cardputer Zero用のランチャー＆シェル「Harbour Shell」</title>
+      <link>https://inajob.github.io/iroiro-review/post/cardputer-zero%E7%94%A8%E3%81%AE%E3%83%A9%E3%83%B3%E3%83%81%E3%83%A3%E3%83%BC%E3%82%B7%E3%82%A7%E3%83%ABharbour-shell/</link>
+      <pubDate>Wed, 02 Dec 2026 20:57:46 +0000</pubDate>
+      
+      <guid>https://inajob.github.io/iroiro-review/post/cardputer-zero%E7%94%A8%E3%81%AE%E3%83%A9%E3%83%B3%E3%83%81%E3%83%A3%E3%83%BC%E3%82%B7%E3%82%A7%E3%83%ABharbour-shell/</guid>
+      <description>&lt;img src="https://inajob.github.io/iroiro-review/img/Cardputer Zero用のランチャー＆シェル「Harbour Shell」.jpg"&gt;@kurogedelic のポスト on X（2026-11-19 15:55） / Xから発見。画像もここから転載。
+M5Stack Cardputerというのは、小型の画面やキーボード、マイコンなどを一体化したカードサイズの端末で、手元でちょっとしたツールや自作プログラムを動かすためのハードウェアです。
+特にそのシリーズのM5Stack Cardputer ZeroはRaspberry Pi Compute Module 0（CM0）を搭載しておりLinuxが動作します。
+この記事では、M5Stack Cardputer Zero向けのホーム画面とアプリ群として作られた「HarbourShell」が紹介されています。curl経由でシェルスクリプトを実行して導入する形になっており、小型デバイス上で扱いやすい起動環境やアプリセットを整える試みになっています。詳しい構成や収録アプリの内容はリポジトリのREADMEやソースコードを見てみてください。
+小型のキーボード付きデバイス向けにホーム画面やアプリ群をまとめて用意するアプローチが面白いと感じました。</description>
+    </item>
     
     <item>
       <title>F1C100SをコアとしたSBC</title>
@@ -123,18 +136,6 @@ ESP32-P4というのは、高性能なRISC-Vコアを搭載し、ディスプレ
 PaperDIYというのは、M5Stack社が提供するESP32-S3R8マイコンと4.7インチの電子ペーパーを組み合わせた開発キットで、3Dプリント製のオープンソース筐体や電源管理チップ、microSDカードスロットなどを備えています。
 この記事では、このPaperDIYをベースとして自作PDA端末を構築するための設計や構成がGitHub上で公開されており、ハードウェアの配線やArduinoなどを用いたファームウェアの実装アプローチを確認することができます。
 市販の開発キットとオープンソースの設計を組み合わせることで、コンパクトな電子ペーパー端末を手軽に自作できる点が面白いと感じました。</description>
-    </item>
-    
-    <item>
-      <title>ESP32-S3用のWasmが動く小さなOS「KoaOS」</title>
-      <link>https://inajob.github.io/iroiro-review/post/esp32-s3%E7%94%A8%E3%81%AEwasm%E3%81%8C%E5%8B%95%E3%81%8F%E5%B0%8F%E3%81%95%E3%81%AAoskoaos/</link>
-      <pubDate>Tue, 17 Nov 2026 21:00:30 +0000</pubDate>
-      
-      <guid>https://inajob.github.io/iroiro-review/post/esp32-s3%E7%94%A8%E3%81%AEwasm%E3%81%8C%E5%8B%95%E3%81%8F%E5%B0%8F%E3%81%95%E3%81%AAoskoaos/</guid>
-      <description>&lt;img src="https://inajob.github.io/iroiro-review/img/ESP32-S3用のWasmが動く小さなOS「KoaOS」.jpg"&gt;A Tiny OS For A Tiny Boardから発見。画像もここから転載。
-WebAssembly(Wasm)というのは特定のCPUアーキテクチャに依存せず、軽量かつ安全なサンドボックス上でプログラムを実行できるバイナリ形式のことです。
-この記事紹介されているのは、ESP32-S3を搭載したHeltecのボード向けに開発された、C言語のSDKやUNIX風のシェルを備えるヘッドレスな軽量環境「KoaOS」です。 さらGitHubのにリポジトリの方を見るとFreeRTOSを土台にしつつ、シリアル経由での操作やWasmによるアプリの動的追加、ケイパビリティベースの権限管理といったユニークな仕組みが実装されている点が詳しく解説されています。
-マイコンの上で動くこうした簡易的なランタイム環境やシェルの試みは、ファームウェアを丸ごと書き換えることなく安全に小規模デバイスの可能性を広げるアプローチとして面白いと感じました。</description>
     </item>
     
   </channel>
