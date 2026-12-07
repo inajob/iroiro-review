@@ -5,9 +5,21 @@
     <description>Recent content in ハプティックフィードバック on inajobのいろいろレビュー</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>ja-JP</language>
-    <lastBuildDate>Wed, 18 Jan 2023 23:20:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 21:52:32 +0000</lastBuildDate>
     
 	<atom:link href="https://inajob.github.io/iroiro-review/tags/%E3%83%8F%E3%83%97%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%95%E3%82%A3%E3%83%BC%E3%83%89%E3%83%90%E3%83%83%E3%82%AF/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>MacBookのトラックパッドを使って音を生成する</title>
+      <link>https://inajob.github.io/iroiro-review/post/macbook%E3%81%AE%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E3%83%91%E3%83%83%E3%83%89%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E9%9F%B3%E3%82%92%E7%94%9F%E6%88%90%E3%81%99%E3%82%8B/</link>
+      <pubDate>Mon, 07 Dec 2026 21:52:32 +0000</pubDate>
+      
+      <guid>https://inajob.github.io/iroiro-review/post/macbook%E3%81%AE%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E3%83%91%E3%83%83%E3%83%89%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E9%9F%B3%E3%82%92%E7%94%9F%E6%88%90%E3%81%99%E3%82%8B/</guid>
+      <description>&lt;img src="https://inajob.github.io/iroiro-review/img/MacBookのトラックパッドを使って音を生成する.jpg"&gt;It Isn’t That The Trackpad Sings Well…から発見。画像もここから転載。
+感圧タッチトラックパッドというのは、物理スイッチの代わりにアクチュエータでガラス面を振動させてクリック感を作る仕組みのことです。
+この記事では、MacBookのトラックパッド用ハプティック機構を高速駆動してガラス面を振動させ、スピーカーを使わずに音やトーンを生成する試みを紹介しています。公式APIの定型的なタップではなく、非公開のMultitouchSupportインターフェースや共振特性を利用している点など、詳しい仕組みは本文を確認してみてください。
+ハードディスクやステッピングモーターで音を鳴らす手法と同じく、本来の用途ではないアクチュエータの振動を音に変換する発想が面白いと感じました。</description>
+    </item>
     
     <item>
       <title>ハプティックフィードバックのあるマウス</title>
