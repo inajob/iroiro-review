@@ -5,9 +5,21 @@
     <description>Recent content in 3Dプリンタ on inajobのいろいろレビュー</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>ja-JP</language>
-    <lastBuildDate>Wed, 18 Nov 2026 21:43:39 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:12:59 +0000</lastBuildDate>
     
 	<atom:link href="https://inajob.github.io/iroiro-review/tags/3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>大半がレゴで作られた3Dプリンタ</title>
+      <link>https://inajob.github.io/iroiro-review/post/%E5%A4%A7%E5%8D%8A%E3%81%8C%E3%83%AC%E3%82%B4%E3%81%A7%E4%BD%9C%E3%82%89%E3%82%8C%E3%81%9F3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/</link>
+      <pubDate>Wed, 09 Dec 2026 00:12:59 +0000</pubDate>
+      
+      <guid>https://inajob.github.io/iroiro-review/post/%E5%A4%A7%E5%8D%8A%E3%81%8C%E3%83%AC%E3%82%B4%E3%81%A7%E4%BD%9C%E3%82%89%E3%82%8C%E3%81%9F3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/</guid>
+      <description>&lt;img src="https://inajob.github.io/iroiro-review/img/大半がレゴで作られた3Dプリンタ.jpg"&gt;A LEGO 3D Printerから発見。画像もここから転載。
+3Dプリンタのフレームや駆動系などの構造は、一般的にアルミフレームや金属プレート、樹脂製のプリントパーツ、リニアレールやリードスクリューといった金属製の機械要素で作られます。
+この記事では、92%をレゴブロックで構成した3Dプリンタ「Studprint」が紹介されています。フレームやベッドだけでなく軸駆動のリードスクリューにもレゴを活用しており、ステッピングモーターや電子部品のマウント用などの最小限の非レゴパーツのCADデータとともにオープンソースとして公開されています。詳しい構成や作例は元記事を確認してください。
+一般的な金属や樹脂パーツの代わりにレゴを軸駆動まで組み込み、制約を抱えながらも造形まで成立させている点が面白いと感じました。</description>
+    </item>
     
     <item>
       <title>PaperDIY Complete Kitを使ったハンドヘルドPC</title>
@@ -118,19 +130,6 @@ CADで細かな格子を描く手間を省き、スライサーのインフィ�
 この記事では、サポート材を使わずに水平なオーバーハングを印刷するための手法として、ノズルの走査線を水面の波紋（ウェーブ）のような軌道にして端から成長させていくウェーブオーバーハング（Wave Overhangs）という技術が紹介されています。従来の弧状（Arc）パス で発生していた中央部のくぼみを防げる一方で、反り（ワーピング）の発生といった課題もあり、現在はOrca Slicerのフォーク版などでオープンソースコミュニティによる検証が進められています。
 スライサーのパス生成アルゴリズムの工夫だけで、物理的なサポートなしに水平面の造形精度をどこまで向上できるかという点が面白いと感じました。
  </description>
-    </item>
-    
-    <item>
-      <title>ナットを埋め込むための3Dプリントの造形テクニック</title>
-      <link>https://inajob.github.io/iroiro-review/post/%E3%83%8A%E3%83%83%E3%83%88%E3%82%92%E5%9F%8B%E3%82%81%E8%BE%BC%E3%82%80%E3%81%9F%E3%82%81%E3%81%AE3d%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E3%81%AE%E9%80%A0%E5%BD%A2%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF/</link>
-      <pubDate>Wed, 26 Aug 2026 22:22:40 +0000</pubDate>
-      
-      <guid>https://inajob.github.io/iroiro-review/post/%E3%83%8A%E3%83%83%E3%83%88%E3%82%92%E5%9F%8B%E3%82%81%E8%BE%BC%E3%82%80%E3%81%9F%E3%82%81%E3%81%AE3d%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E3%81%AE%E9%80%A0%E5%BD%A2%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF/</guid>
-      <description>&lt;img src="https://inajob.github.io/iroiro-review/img/ナットを埋め込むための3Dプリントの造形テクニック.jpg"&gt;のらあざ社長@機械設計in大阪 さんのPostから発見。画像もここから転載。
-ナットを埋め込むための3Dプリントの造形テクニック
-3Dプリンタ出力品に金属ねじ（ナット）を組み込む手法としては、はんだごてなどで熱を加えて埋め込む「熱インサート（インサートナット）」が一般的かつ強度的にも確実です。
-一方で、ポストにあるような「ナット埋め込み造形は、事前にCADで精度よくクリアランスや保持構造をデータ化しておく必要があり、設計の手間がかかりますが、一般的なナットを利用できるという点はメリットと言えます。
-細かい造形を工夫することで、ナットをうまく保持できる構造を実現しており、3Dプリンタならではの造形と言えます。</description>
     </item>
     
   </channel>
