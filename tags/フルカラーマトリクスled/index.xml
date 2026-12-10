@@ -5,9 +5,22 @@
     <description>Recent content in フルカラーマトリクスLED on inajobのいろいろレビュー</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>ja-JP</language>
-    <lastBuildDate>Tue, 13 Oct 2026 21:55:20 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:50:31 +0000</lastBuildDate>
     
 	<atom:link href="https://inajob.github.io/iroiro-review/tags/%E3%83%95%E3%83%AB%E3%82%AB%E3%83%A9%E3%83%BC%E3%83%9E%E3%83%88%E3%83%AA%E3%82%AF%E3%82%B9led/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>大きなLEDストリップで作ったテトリス</title>
+      <link>https://inajob.github.io/iroiro-review/post/%E5%A4%A7%E3%81%8D%E3%81%AAled%E3%82%B9%E3%83%88%E3%83%AA%E3%83%83%E3%83%97%E3%81%A7%E4%BD%9C%E3%81%A3%E3%81%9F%E3%83%86%E3%83%88%E3%83%AA%E3%82%B9/</link>
+      <pubDate>Thu, 10 Dec 2026 21:50:31 +0000</pubDate>
+      
+      <guid>https://inajob.github.io/iroiro-review/post/%E5%A4%A7%E3%81%8D%E3%81%AAled%E3%82%B9%E3%83%88%E3%83%AA%E3%83%83%E3%83%97%E3%81%A7%E4%BD%9C%E3%81%A3%E3%81%9F%E3%83%86%E3%83%88%E3%83%AA%E3%82%B9/</guid>
+      <description>&lt;img src="https://inajob.github.io/iroiro-review/img/大きなLEDストリップで作ったテトリス.jpg"&gt;Giant Tetris Built From LED Stripsから発見。画像もここから転載。
+LEDマトリクスの光拡散というのは、LED直視の強い点光源をそのまま使うとブロックの境界がぼやけたり隣り合うマスへ光が漏れたりして、ドット絵の輪郭が曖昧になりやすいという現象です。
+この記事では、木製ベースにアドレサブルLEDテープを配置し、ESP32で制御する大型テトリス表示機が紹介されています。各マスに3Dプリントの白い拡散キューブを被せつつ、キューブ同士のあいだに黒い仕切り層を入れて隣への光漏れを抑えており、上部の小型パネルでネクストやスコアを表示できるほか、アプリから別ゲームや時計・照明モードにも切り替えられる構成になっています。細かな設計や部品構成が気になる人は元記事を確認してみてください。
+白い拡散キューブと黒い仕切り層を組み合わせて光の混ざりを抑える工夫の点が面白いと感じました。
+ </description>
+    </item>
     
     <item>
       <title>8×16のフルカラーLEDを搭載したBadge</title>
