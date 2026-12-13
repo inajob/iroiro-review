@@ -5,9 +5,22 @@
     <description>Recent content in 3Dプリンタ on inajobのいろいろレビュー</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>ja-JP</language>
-    <lastBuildDate>Wed, 09 Dec 2026 23:59:48 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 21:53:09 +0000</lastBuildDate>
     
 	<atom:link href="https://inajob.github.io/iroiro-review/tags/3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>糸と3Dプリントで作られたノブ2つのCoreXY体験デモ</title>
+      <link>https://inajob.github.io/iroiro-review/post/%E7%B3%B8%E3%81%A83d%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E3%81%A7%E4%BD%9C%E3%82%89%E3%82%8C%E3%81%9F%E3%83%8E%E3%83%962%E3%81%A4%E3%81%AEcorexy%E4%BD%93%E9%A8%93%E3%83%87%E3%83%A2/</link>
+      <pubDate>Sun, 13 Dec 2026 21:53:09 +0000</pubDate>
+      
+      <guid>https://inajob.github.io/iroiro-review/post/%E7%B3%B8%E3%81%A83d%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E3%81%A7%E4%BD%9C%E3%82%89%E3%82%8C%E3%81%9F%E3%83%8E%E3%83%962%E3%81%A4%E3%81%AEcorexy%E4%BD%93%E9%A8%93%E3%83%87%E3%83%A2/</guid>
+      <description>&lt;img src="https://inajob.github.io/iroiro-review/img/糸と3Dプリントで作られたノブ2つのCoreXY体験デモ.jpg"&gt;Printable CoreXY Demo Shows You The Ropesから発見。画像もここから転載。
+CoreXYというのは、固定した2つのモーターとベルトの取り回しでヘッドをXYに動かす方式で、2つを同方向に回すとX、逆方向に回すとY、片方だけ回すと斜めに動きます。ベルトは2本のループで、交差する所で触れないよう高さをずらして張ってあります。
+この記事では、その対応を手で確かめるための3Dプリント製デモを紹介しています。モーターの代わりにノブが2つあり、同方向に回すとX、逆方向に回すとY、片方だけ回すと斜めに動きます。作者のブログにはノブの角度からキャリッジ位置を求める式と、スライダーで動かせるインタラクティブモデルも載っています。式の詳細は元記事とブログを読んでみてください。
+動きの仕組みを、実際に手を動かして理解できる教材にしている点が面白いと感じました。
+ </description>
+    </item>
     
     <item>
       <title>「ピンヘッダー折れる君」と「ワイヤーを決まった長さで切れる君」</title>
@@ -115,19 +128,6 @@ CADで細かな格子を描く手間を省き、スライサーのインフィ�
 3Dプリントで基板固定台の作例は様々ありますが、自重が軽く、基板にはんだ付けの熱やテンションを加えた際に作業台の上で動いてしまいやすい課題があります。
 この記事では、70g未満のフィラメントで出力できるコンパクトなPCBバイスでありながら、はんだリール自体をカウンターウェイトとしてセットすることで安定性を補う設計が紹介されています。
 身近な消耗品を作業台の重しとして機構の一部に組み込む発想が合理的で面白いです。</description>
-    </item>
-    
-    <item>
-      <title>3Dプリンタで作られた風船バンジョー</title>
-      <link>https://inajob.github.io/iroiro-review/post/3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%81%A7%E4%BD%9C%E3%82%89%E3%82%8C%E3%81%9F%E9%A2%A8%E8%88%B9%E3%83%90%E3%83%B3%E3%82%B8%E3%83%A7%E3%83%BC/</link>
-      <pubDate>Mon, 31 Aug 2026 21:47:27 +0000</pubDate>
-      
-      <guid>https://inajob.github.io/iroiro-review/post/3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%81%A7%E4%BD%9C%E3%82%89%E3%82%8C%E3%81%9F%E9%A2%A8%E8%88%B9%E3%83%90%E3%83%B3%E3%82%B8%E3%83%A7%E3%83%BC/</guid>
-      <description>&lt;img src="https://inajob.github.io/iroiro-review/img/3Dプリンタで作られた風船バンジョー.jpg"&gt;May This Balloon Banjo Resonate With Youから発見。画像もここから転載。
-ほとんどの弦楽器の音を大きくするための「響き胴」は、構造や容量が固定されているため音響特性を変更できません。
-この記事では、響き胴に風船を採用することで、空気圧や膜の張り具合によって音の響きを可変にした「バルーンバンジョー」というDIY楽器が紹介されています。金属部品を使わず3Dプリントパーツで組める設計になっており、風船の膨らませ方やテグスの張力を変えるだけで音が変化する仕組みです。
-身近な風船を題材にしつつ、風船の空気圧をそのまま可変の音増幅機構として組み込む発想が面白いと感じました。
- </description>
     </item>
     
   </channel>

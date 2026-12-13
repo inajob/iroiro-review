@@ -5,9 +5,22 @@
     <description>Recent content in Posts on inajobのいろいろレビュー</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>ja-JP</language>
-    <lastBuildDate>Thu, 10 Dec 2026 21:50:31 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 21:53:09 +0000</lastBuildDate>
     
 	<atom:link href="https://inajob.github.io/iroiro-review/post/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>糸と3Dプリントで作られたノブ2つのCoreXY体験デモ</title>
+      <link>https://inajob.github.io/iroiro-review/post/%E7%B3%B8%E3%81%A83d%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E3%81%A7%E4%BD%9C%E3%82%89%E3%82%8C%E3%81%9F%E3%83%8E%E3%83%962%E3%81%A4%E3%81%AEcorexy%E4%BD%93%E9%A8%93%E3%83%87%E3%83%A2/</link>
+      <pubDate>Sun, 13 Dec 2026 21:53:09 +0000</pubDate>
+      
+      <guid>https://inajob.github.io/iroiro-review/post/%E7%B3%B8%E3%81%A83d%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E3%81%A7%E4%BD%9C%E3%82%89%E3%82%8C%E3%81%9F%E3%83%8E%E3%83%962%E3%81%A4%E3%81%AEcorexy%E4%BD%93%E9%A8%93%E3%83%87%E3%83%A2/</guid>
+      <description>&lt;img src="https://inajob.github.io/iroiro-review/img/糸と3Dプリントで作られたノブ2つのCoreXY体験デモ.jpg"&gt;Printable CoreXY Demo Shows You The Ropesから発見。画像もここから転載。
+CoreXYというのは、固定した2つのモーターとベルトの取り回しでヘッドをXYに動かす方式で、2つを同方向に回すとX、逆方向に回すとY、片方だけ回すと斜めに動きます。ベルトは2本のループで、交差する所で触れないよう高さをずらして張ってあります。
+この記事では、その対応を手で確かめるための3Dプリント製デモを紹介しています。モーターの代わりにノブが2つあり、同方向に回すとX、逆方向に回すとY、片方だけ回すと斜めに動きます。作者のブログにはノブの角度からキャリッジ位置を求める式と、スライダーで動かせるインタラクティブモデルも載っています。式の詳細は元記事とブログを読んでみてください。
+動きの仕組みを、実際に手を動かして理解できる教材にしている点が面白いと感じました。
+ </description>
+    </item>
     
     <item>
       <title>大きなLEDストリップで作ったテトリス</title>
@@ -119,20 +132,6 @@ Allwinner F1C100sというのは、DRAMをパッケージ内に内蔵してい�
 この記事では、2.5mのWS2812B LEDテープを切らずにそのまま3Dプリント筐体へ折り畳みながら通すことで、7×19のピクセルクロックを作る工夫が紹介されています。折り返し部分の内側に回って使われないLEDがいくつか出ますが、切り貼りの手間を省けるようにしており、ESP32とWebSerialやブラウザ上の設定画面を組み合わせた手軽な作りや、数層だけの3Dプリント面をディフューザーとして使う点にも触れられています。詳しい仕組みや作例は本文を確認してみてください。
 LEDテープを切らずにそのまま折り返して配置してしまう割り切り方が面白いと感じました。
 【参考価格】BTF-LIGHTING WS2812B ECO LEDテープライト RGBIC 1m 60LEDs/m 個別にアドレス指定可能 DC5V IP30</description>
-    </item>
-    
-    <item>
-      <title>15ドルで作れる壁掛けペンプロッタ</title>
-      <link>https://inajob.github.io/iroiro-review/post/15%E3%83%89%E3%83%AB%E3%81%A7%E4%BD%9C%E3%82%8C%E3%82%8B%E5%A3%81%E6%8E%9B%E3%81%91%E3%83%9A%E3%83%B3%E3%83%97%E3%83%AD%E3%83%83%E3%82%BF/</link>
-      <pubDate>Sun, 29 Nov 2026 21:22:31 +0000</pubDate>
-      
-      <guid>https://inajob.github.io/iroiro-review/post/15%E3%83%89%E3%83%AB%E3%81%A7%E4%BD%9C%E3%82%8C%E3%82%8B%E5%A3%81%E6%8E%9B%E3%81%91%E3%83%9A%E3%83%B3%E3%83%97%E3%83%AD%E3%83%83%E3%82%BF/</guid>
-      <description>&lt;img src="https://inajob.github.io/iroiro-review/img/15ドルで作れる壁掛けペンプロッタ.jpg"&gt;Stringent, the $15 Wall Plotterから発見。画像もここから転載。
-ペンプロッタの方式の一つに、壁掛け式のものがあります。
-この記事では、Arduino UNOや28BYJ-48ステッピングモーターなど安価な部品を使い、糸を交差させて壁やホワイトボードに描く最小構成プロッタの変遷が紹介されています。3Dプリント筐体から牛乳パックのキャップや結束バンドで作る版まで広げつつ、SDカードや赤外線リモコン対応へ進化させた流れが書かれており、具体的な配線やコード、シミュレータの詳細は元記事に載っています。
-安い部品でどこまでの性能が出るのか気になります。
-【参考価格】ステッピングモーター28BYJ-48とドライバボード(Amazon)
- </description>
     </item>
     
   </channel>
