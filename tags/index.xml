@@ -5,9 +5,18 @@
     <description>Recent content in Tags on inajobのいろいろレビュー</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>ja-JP</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:21:54 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:50:03 +0000</lastBuildDate>
     
 	<atom:link href="https://inajob.github.io/iroiro-review/tags/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>ESP32-S3</title>
+      <link>https://inajob.github.io/iroiro-review/tags/esp32-s3/</link>
+      <pubDate>Thu, 17 Dec 2026 21:50:03 +0000</pubDate>
+      
+      <guid>https://inajob.github.io/iroiro-review/tags/esp32-s3/</guid>
+      <description>&lt;img src="https://inajob.github.io/iroiro-review"&gt;</description>
+    </item>
     
     <item>
       <title>楽器</title>
@@ -87,15 +96,6 @@
       <pubDate>Thu, 10 Dec 2026 21:50:31 +0000</pubDate>
       
       <guid>https://inajob.github.io/iroiro-review/tags/%E8%A1%A8%E7%A4%BA%E6%A9%9F/</guid>
-      <description>&lt;img src="https://inajob.github.io/iroiro-review"&gt;</description>
-    </item>
-    
-    <item>
-      <title>HACK</title>
-      <link>https://inajob.github.io/iroiro-review/tags/hack/</link>
-      <pubDate>Wed, 09 Dec 2026 23:59:48 +0000</pubDate>
-      
-      <guid>https://inajob.github.io/iroiro-review/tags/hack/</guid>
       <description>&lt;img src="https://inajob.github.io/iroiro-review"&gt;</description>
     </item>
     
