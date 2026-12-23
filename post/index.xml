@@ -5,9 +5,20 @@
     <description>Recent content in Posts on inajobのいろいろレビュー</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>ja-JP</language>
-    <lastBuildDate>Mon, 21 Dec 2026 22:10:49 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:19:39 +0000</lastBuildDate>
     
 	<atom:link href="https://inajob.github.io/iroiro-review/post/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>3Dプリンタとクリップで自作したスライドスイッチ</title>
+      <link>https://inajob.github.io/iroiro-review/post/3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%81%A8%E3%82%AF%E3%83%AA%E3%83%83%E3%83%97%E3%81%A7%E8%87%AA%E4%BD%9C%E3%81%97%E3%81%9F%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%89%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81/</link>
+      <pubDate>Tue, 22 Dec 2026 05:19:39 +0000</pubDate>
+      
+      <guid>https://inajob.github.io/iroiro-review/post/3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%81%A8%E3%82%AF%E3%83%AA%E3%83%83%E3%83%97%E3%81%A7%E8%87%AA%E4%BD%9C%E3%81%97%E3%81%9F%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%89%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81/</guid>
+      <description>&lt;img src="https://inajob.github.io/iroiro-reviewimg/diy-slideswitch.jpg"&gt;3D-Printed Electric Slide Switch (Using Only a Paperclip)から発見。画像もここから転載（CC BY-SA By Aptimex）。
+3Dプリンタとゼムクリップでスライドスイッチを自作する方法を紹介しています。
+スライドスイッチは簡単に手に入る部品ですが、巨大なものや、特殊な形状のものが必要となったときはこのテクニックが役立ちそうです。</description>
+    </item>
     
     <item>
       <title>グラファイト塗料と銅メッキで回路を印刷する</title>
@@ -119,18 +130,6 @@ LEDマトリクスの光拡散というのは、LED直視の強い点光源を�
 3Dプリンタのフレームや駆動系などの構造は、一般的にアルミフレームや金属プレート、樹脂製のプリントパーツ、リニアレールやリードスクリューといった金属製の機械要素で作られます。
 この記事では、92%をレゴブロックで構成した3Dプリンタ「Studprint」が紹介されています。フレームやベッドだけでなく軸駆動のリードスクリューにもレゴを活用しており、ステッピングモーターや電子部品のマウント用などの最小限の非レゴパーツのCADデータとともにオープンソースとして公開されています。詳しい構成や作例は元記事を確認してください。
 一般的な金属や樹脂パーツの代わりにレゴを軸駆動まで組み込み、制約を抱えながらも造形まで成立させている点が面白いと感じました。</description>
-    </item>
-    
-    <item>
-      <title>MacBookのトラックパッドを使って音を生成する</title>
-      <link>https://inajob.github.io/iroiro-review/post/macbook%E3%81%AE%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E3%83%91%E3%83%83%E3%83%89%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E9%9F%B3%E3%82%92%E7%94%9F%E6%88%90%E3%81%99%E3%82%8B/</link>
-      <pubDate>Mon, 07 Dec 2026 21:52:32 +0000</pubDate>
-      
-      <guid>https://inajob.github.io/iroiro-review/post/macbook%E3%81%AE%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E3%83%91%E3%83%83%E3%83%89%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E9%9F%B3%E3%82%92%E7%94%9F%E6%88%90%E3%81%99%E3%82%8B/</guid>
-      <description>&lt;img src="https://inajob.github.io/iroiro-review/img/MacBookのトラックパッドを使って音を生成する.jpg"&gt;It Isn’t That The Trackpad Sings Well…から発見。画像もここから転載。
-感圧タッチトラックパッドというのは、物理スイッチの代わりにアクチュエータでガラス面を振動させてクリック感を作る仕組みのことです。
-この記事では、MacBookのトラックパッド用ハプティック機構を高速駆動してガラス面を振動させ、スピーカーを使わずに音やトーンを生成する試みを紹介しています。公式APIの定型的なタップではなく、非公開のMultitouchSupportインターフェースや共振特性を利用している点など、詳しい仕組みは本文を確認してみてください。
-ハードディスクやステッピングモーターで音を鳴らす手法と同じく、本来の用途ではないアクチュエータの振動を音に変換する発想が面白いと感じました。</description>
     </item>
     
   </channel>

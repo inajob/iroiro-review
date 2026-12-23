@@ -5,9 +5,20 @@
     <description>Recent content in 3Dプリンタ on inajobのいろいろレビュー</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>ja-JP</language>
-    <lastBuildDate>Mon, 21 Dec 2026 22:10:49 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:19:39 +0000</lastBuildDate>
     
 	<atom:link href="https://inajob.github.io/iroiro-review/tags/3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>3Dプリンタとクリップで自作したスライドスイッチ</title>
+      <link>https://inajob.github.io/iroiro-review/post/3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%81%A8%E3%82%AF%E3%83%AA%E3%83%83%E3%83%97%E3%81%A7%E8%87%AA%E4%BD%9C%E3%81%97%E3%81%9F%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%89%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81/</link>
+      <pubDate>Tue, 22 Dec 2026 05:19:39 +0000</pubDate>
+      
+      <guid>https://inajob.github.io/iroiro-review/post/3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%81%A8%E3%82%AF%E3%83%AA%E3%83%83%E3%83%97%E3%81%A7%E8%87%AA%E4%BD%9C%E3%81%97%E3%81%9F%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%89%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81/</guid>
+      <description>&lt;img src="https://inajob.github.io/iroiro-reviewimg/diy-slideswitch.jpg"&gt;3D-Printed Electric Slide Switch (Using Only a Paperclip)から発見。画像もここから転載（CC BY-SA By Aptimex）。
+3Dプリンタとゼムクリップでスライドスイッチを自作する方法を紹介しています。
+スライドスイッチは簡単に手に入る部品ですが、巨大なものや、特殊な形状のものが必要となったときはこのテクニックが役立ちそうです。</description>
+    </item>
     
     <item>
       <title>グラファイト塗料と銅メッキで回路を印刷する</title>
@@ -115,19 +126,6 @@ CADで細かな格子を描く手間を省き、スライサーのインフィ�
 積層式の3Dプリントにおける反りというのは、ノズルから出た樹脂が冷えて固まる際にわずかに縮み、底面の角が浮き上がってしまう現象です。
 この記事では、底面が広いモデルの接触面を浅いグリッドパターンで分割し、樹脂が縮む力を分散させることで反りを防ぐ設計手法が紹介されています。モデルの壁厚やインフィル設定の変更、ブリムの追加といったスライサー側の調整だけでなく、CAD設計の段階からプリント特性を考慮するアプローチの大まかな概要がまとめられており、具体的なグリッド幅や詳細なパラメータが気になる方は原文の確認をお勧めします。
 スライサーの力に頼るだけでなく、モデルの形状自体を工夫してプリント失敗を防ぐという点が面白いと感じました。</description>
-    </item>
-    
-    <item>
-      <title>レーザー加工で3Dプリントの表面を滑らかにする</title>
-      <link>https://inajob.github.io/iroiro-review/post/%E3%83%AC%E3%83%BC%E3%82%B6%E3%83%BC%E5%8A%A0%E5%B7%A5%E3%81%A73d%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E3%81%AE%E8%A1%A8%E9%9D%A2%E3%82%92%E6%BB%91%E3%82%89%E3%81%8B%E3%81%AB%E3%81%99%E3%82%8B/</link>
-      <pubDate>Thu, 10 Sep 2026 23:44:26 +0000</pubDate>
-      
-      <guid>https://inajob.github.io/iroiro-review/post/%E3%83%AC%E3%83%BC%E3%82%B6%E3%83%BC%E5%8A%A0%E5%B7%A5%E3%81%A73d%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E3%81%AE%E8%A1%A8%E9%9D%A2%E3%82%92%E6%BB%91%E3%82%89%E3%81%8B%E3%81%AB%E3%81%99%E3%82%8B/</guid>
-      <description>&lt;img src="https://inajob.github.io/iroiro-review/img/レーザー加工で3Dプリントの表面を滑らかにする.jpg"&gt;Laser Your Way To Smoother FDM 3D Printsから発見。画像もここから転載。
-3Dプリント成果物の表面は特徴的なデコボコが形成されてしまい、場合によってはそれが問題になることもあります。
-この記事では、ダイオードレーザーで表面を微少に再融解させて積層痕を削る手法を紹介しています。積層痕を消すためにプリントヘッド周辺にレーザーを後付けし、上面や側面のなめらかさをどこまで出せるかを検証するユニークな発想ですが、パラメータ調整や壁面への照射角度の制御など課題も多い点が提示されています。
-レーザーの熱エネルギーで樹脂表面の凹凸をコントロールする発想が面白く、後処理のプロセス自体をプリント動作と一体化させるアプローチに大きな可能性を感じました。
- </description>
     </item>
     
   </channel>
