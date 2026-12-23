@@ -5,9 +5,22 @@
     <description>Recent content in ESP32-S3 on inajobのいろいろレビュー</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>ja-JP</language>
-    <lastBuildDate>Thu, 17 Dec 2026 21:50:03 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:35:32 +0000</lastBuildDate>
     
 	<atom:link href="https://inajob.github.io/iroiro-review/tags/esp32-s3/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>静電容量タッチで操作するESP32-S3をコアとしたシンセ</title>
+      <link>https://inajob.github.io/iroiro-review/post/%E9%9D%99%E9%9B%BB%E5%AE%B9%E9%87%8F%E3%82%BF%E3%83%83%E3%83%81%E3%81%A7%E6%93%8D%E4%BD%9C%E3%81%99%E3%82%8Besp32-s3%E3%82%92%E3%82%B3%E3%82%A2%E3%81%A8%E3%81%97%E3%81%9F%E3%82%B7%E3%83%B3%E3%82%BB/</link>
+      <pubDate>Tue, 22 Dec 2026 21:35:32 +0000</pubDate>
+      
+      <guid>https://inajob.github.io/iroiro-review/post/%E9%9D%99%E9%9B%BB%E5%AE%B9%E9%87%8F%E3%82%BF%E3%83%83%E3%83%81%E3%81%A7%E6%93%8D%E4%BD%9C%E3%81%99%E3%82%8Besp32-s3%E3%82%92%E3%82%B3%E3%82%A2%E3%81%A8%E3%81%97%E3%81%9F%E3%82%B7%E3%83%B3%E3%82%BB/</guid>
+      <description>&lt;img src="https://inajob.github.io/iroiro-review/img/静電容量タッチで操作するESP32-S3をコアとしたシンセ.jpg"&gt;Budget Synth Build Simplifies Sound Theoryから発見。画像もここから転載。
+減算方式シンセサイザーというのは、倍音を多く含む波形からフィルターで不要な周波数帯域を削り出し、エンベロープで音量の時間変化をつけて音を作る合成手法のことです、オシレーターの素の波形そのままよりも楽器らしい抑揚や表情が出しやすくなります。
+この記事では、ESP32-S3-DevKitC-1やPCM5102A DAC、MPR121静電容量タッチセンサーといった手頃な部品を組み合わせたオープンソースのDIYシンセサイザー「TYPE-2 V1.6」が紹介されています。最大7音の同時発音やUSB MIDI対応に加え、フィルターやエンベロープ、アナログ回路の揺らぎを再現する処理を備え、静電容量タッチパッドでルート音と和音ボイシングを組み合わせて演奏できる構成になっており、詳しい回路やファームウェアは元記事やGitHubで確認できます。
+デジタル処理でありながらアナログ的な揺らぎを再現しつつ、静電容量タッチによって和音操作のしやすさを両立している点が面白いと感じました。
+ </description>
+    </item>
     
     <item>
       <title>ELFバイナリを動かすESP32-S3用OS</title>
@@ -121,19 +134,6 @@ ESP32ほどの性能があれば簡単な音を出すシステムを作る自体
 この記事では、スマートフォンの置き場所となる3Dプリント製のスタンドにタクトスイッチとESP32-S3を組み込み、スマホを置いている時間を「集中時間」として記録するガジェットを紹介しています。
 スマホを持ち上げるとOLEDディスプレイで5秒のカウントダウンが始まり、時間内に戻さないと記録がリセットされる仕組みや、本体のWebサーバーから生産性のヒートマップを確認できる機能など、心理的なアプローチをハードウェアで実装する概要がまとめられています。
 スマートフォンの台の部分で使用時間を推定するというアイデアは素朴ですが、コロンブスの卵的な発想で面白いです。
- </description>
-    </item>
-    
-    <item>
-      <title>ESP32-S3をコアとしたキーボード一体型Cyberdeck</title>
-      <link>https://inajob.github.io/iroiro-review/post/esp32-s3%E3%82%92%E3%82%B3%E3%82%A2%E3%81%A8%E3%81%97%E3%81%9F%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E4%B8%80%E4%BD%93%E5%9E%8Bcyberdeck/</link>
-      <pubDate>Tue, 26 May 2026 00:40:09 +0000</pubDate>
-      
-      <guid>https://inajob.github.io/iroiro-review/post/esp32-s3%E3%82%92%E3%82%B3%E3%82%A2%E3%81%A8%E3%81%97%E3%81%9F%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E4%B8%80%E4%BD%93%E5%9E%8Bcyberdeck/</guid>
-      <description>&lt;img src="https://inajob.github.io/iroiro-review/img/ESP32-S3をコアとしたキーボード一体型Cyberdeck.jpg"&gt;[GR3ML1N] — A compact, handheld cyberdeck built for chaos — Andy Warburtonから発見。画像もここから転載。
-CyberdeckというとRaspberry PiのようなLinuxがブートするマシンのものが多いですが、この記事で紹介するのはESP32-S3をコアとしたものです。
-左右に分割されたキーボードの間に液晶画面が搭載されており、キーボード一体型パソコンと言えるような構成です。
-Linuxではないので、利用できるアプリケーションは少ないですが、瞬時に起動できるというのは魅力的です。
  </description>
     </item>
     
